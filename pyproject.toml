@@ -1,0 +1,17 @@
+[project]
+name = "leptosense"
+version = "1.0.0"
+description = "AI-Powered Leptospirosis Outbreak Forecasting and Early Warning System"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-v"
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

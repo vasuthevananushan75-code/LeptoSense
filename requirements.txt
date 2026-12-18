@@ -1,0 +1,44 @@
+# Data Processing
+numpy
+pandas
+scipy
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+joblib
+
+# Backend API
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# Data Collection
+requests
+httpx
+
+# Database
+sqlalchemy
+psycopg[binary]
+
+# Configuration
+python-dotenv
+pyyaml
+
+# Testing
+pytest
+pytest-cov
+
+# Code Quality
+ruff
+
+# Data Science Environment
+jupyter
+ipykernel
