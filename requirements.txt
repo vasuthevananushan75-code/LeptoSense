@@ -1,26 +1,21 @@
-# Data Processing
-numpy
-pandas
-scipy
-
-# Data Visualization
-matplotlib
-seaborn
-plotly
-
-# Machine Learning
-scikit-learn
-xgboost
-lightgbm
-joblib
-
 # Backend API
 fastapi
 uvicorn[standard]
-pydantic
-pydantic-settings
 
-# Data Collection
+# Dashboard
+streamlit
+plotly
+
+# Data Processing
+pandas
+numpy==2.4.6
+
+# Machine Learning
+scikit-learn==1.10.0
+xgboost
+joblib==1.6.0
+
+# API Communication
 requests
 httpx
 
@@ -31,6 +26,7 @@ psycopg[binary]
 # Configuration
 python-dotenv
 pyyaml
+pydantic-settings
 
 # Testing
 pytest
@@ -42,3 +38,6 @@ ruff
 # Data Science Environment
 jupyter
 ipykernel
+
+# API Rate Limiting
+slowapi

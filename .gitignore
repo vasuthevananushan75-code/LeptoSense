@@ -21,3 +21,43 @@ mlruns/
 .idea/
 .DS_Store
 Thumbs.db
+
+.env.database
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Logs and temporary files
+logs/
+src/logs/
+*.log
+build-error.txt
+
+# Backups
+*.backup
+*.bak
+*.step*-backup*
+*.ratelimit-backup
+*.security-backup
+
+# IDE and cache
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+docker-compose.backup.yml
