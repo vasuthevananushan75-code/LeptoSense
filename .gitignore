@@ -61,3 +61,21 @@ build-error.txt
 *.sqlite3
 
 docker-compose.backup.yml
+
+!models/
+!models/leptosense_gradient_boosting.joblib
+
+# Required LeptoSense runtime files
+!models/
+!models/leptosense_gradient_boosting.joblib
+
+!data/raw/
+data/raw/*
+!data/raw/weather_all_districts.csv
+
+!data/processed/
+data/processed/*
+!data/processed/district_coordinates.csv
+!data/processed/leptosense_features.csv
+!data/processed/leptosense_risk_predictions.csv
+!data/processed/leptospirosis_monthly_long.csv
